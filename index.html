@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA PORTFOLIO</title>
+     <link rel="stylesheet" href="style.css">
+         <script defer src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div id="header">
+       <div class="container">
+        <nav>
+          <p class="logo"><span>I<span class="dot">.</span></span >A </p>
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                  <li><a href="#contact">Contact</a></li>
+                  <i class="fa-regular fa-circle-xmark" onclick="closemenu()"></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+            <P>Front end <br><span>Web Developer</span>/<br><span class="grapgic">Graphic Designer.</span> <P>
+                <h1>Hi, I'm <span>Ibrahim,</span> <br>Ahmed From Pakistan.</h1>
+        </div>
+       </div>
+    </div>
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="pic/user.png">
+            </div>
+             <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <P>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Pariatur accusantium maiores vel autem dolor cumque voluptatibus sit, totam consequatur id aut corrupti suscipit! Consequuntur nesciunt ut architecto dolore totam molestias!</P>
+
+                <div class="tab-titles">
+                    <P class="tab-links active-link" onclick="opentab('skills')">Skills</P>
+                     <P class="tab-links" onclick="opentab('experience')">Experience</P>
+                      <P class="tab-links" onclick="opentab('education')">Education</P>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>Web Development</span><br>Front End Web Developer with HTML/CSS/JS</li>
+                         <li><span>Graphic Designer</span><br>Corel draw , PhotoShop </li>
+                          <li><span>Computer Operater</span><br>Ms Office ,Urdu Writting etc</li>
+                          <li><span>Meta/google Adds</span><br>Meta/Google Adds Expert</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2025-current</span><br>WEB DEV & META/GOOGLE ADDS Traning at skills hub Pakistan Instute.</li>
+                         <li><span>2024</span><br>Freelancing on Fiver/Freelencer.com  </li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>2022-2024</span><br> Complete Matric form Board of RWP. </li>
+                        <li><span>2022-2024</span><br> Completing Computer Opeartor Course from Tevta Insitute.. </li>
+                         <li><span>2025</span><br> Sarting I.com From AIOU</li>
+                    </ul>
+                </div>
+             </div>
+        </div>
+    </div>
+</div>
+<!-- --------services--------- -->
+ <div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Devlopment</h2>
+                <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat tenetur ipsum ad laboriosam, consequatur, fugit placeat in, expedita iste dolorum accusantium odit aut voluptas maiores cumque sequi voluptates unde dolores?</P>
+                <a href="#">learn more</a>
+            </div>
+             <div>
+               <i class="fa-solid fa-pen-fancy"></i>
+                <h2>Graphic Designer</h2>
+                <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat tenetur ipsum ad laboriosam, consequatur, fugit placeat in, expedita iste dolorum accusantium odit aut voluptas maiores cumque sequi voluptates unde dolores?</P>
+                <a href="#">learn more</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-user-plus"></i>
+                <h2>Meta/Google Adds</h2>
+                <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat tenetur ipsum ad laboriosam, consequatur, fugit placeat in, expedita iste dolorum accusantium odit aut voluptas maiores cumque sequi voluptates unde dolores?</P>
+                <a href="#">learn more</a>
+            </div>
+            
+        </div>
+    </div>
+ </div>
+ <!-- --------portfolio------ -->
+  <div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="pic/work-1.png" >
+                <div class="layer">
+                    <h3>Cloning Projects</h3>
+                    <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium, similique.</P>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="pic/work-2.png" >
+                <div class="layer">
+                    <h3>Flyers/Pamplets Desiging</h3>
+                    <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium, similique.</P>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="pic/work-3.png" >
+                <div class="layer">
+                    <h3>Cloning Projects</h3>
+                    <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium, similique.</P>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See More</a>
+    </div>
+  </div>
+  <!-- -------------contect------------ -->
+   <div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+            <h1 class="sub-title">Contact Me</h1>
+            <P><i class="fa-solid fa-paper-plane"></i>ibrahimahmedk.k2007@gmail.com</P>
+       <P><i class="fa-solid fa-phone-volume"></i>03175311590</P>
+            <div class="socials-icons">
+            <a href="https://www.facebook.com/share/17DZxXC4bj/"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                  <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                   <a href="https://wa.me/923175311590"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            <a href="pic/IBRAHIM CV.pdf" download    class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <P>Copyright © Ibrahim 2025</P>
+        <a href="#header"><i class="fa-solid fa-arrow-up-from-bracket"></i></a>
+      <P class="top">  GO TO TOP CLICK THIS ICON! </P>
+    </div>
+   </div>
+</body>
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbzQMwZHHjiUePc4nCfYK4AY8RmAPCTzZ-Bg7Jgqhq5MLGK2S834i4eWQqDvBXrhDPMo/exec';
+  const form = document.forms['submit-to-google-sheet'];
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+      .then(response => console.log('Success!', response))
+      .catch(error => console.error('Error!', error.message));
+  });
+</script>
+
+</html>
